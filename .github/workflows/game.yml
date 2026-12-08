@@ -1,0 +1,119 @@
+name: Basketball README Game
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  play-shot:
+    if: startsWith(github.event.issue.title, 'shoot:')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Process Shot & Update README
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PLAYER: ${{ github.event.issue.user.login }}
+          REPO: ${{ github.repository }}
+        run: |
+          node - <<'EOF'
+          const fs = require('fs');
+
+          const shot = process.env.ISSUE_TITLE.replace('shoot:', '').trim().toLowerCase();
+          if (!['left', 'center', 'right'].includes(shot)) process.exit(0);
+
+          let readme = fs.readFileSync('README.md', 'utf8');
+          const stateMatch = readme.match(/<!-- GAME_STATE:(.*?) -->/);
+          const state = stateMatch ? JSON.parse(stateMatch[1]) : { shots: 0, made: 0, streak: 0, last: '', players: [] };
+
+          const lanes = ['left', 'center', 'right'];
+          const block = lanes[Math.floor(Math.random() * lanes.length)];
+          const scored = shot !== block;
+
+          state.shots += 1;
+          if (scored) {
+            state.made += 1;
+            state.streak += 1;
+            state.last = `SWISH! @${process.env.PLAYER} scored ${shot.toUpperCase()} (defender went ${block.toUpperCase()})!`;
+          } else {
+            state.streak = 0;
+            state.last = `BLOCKED! Defender swatted @${process.env.PLAYER}'s ${shot.toUpperCase()} shot!`;
+          }
+
+          const badge = scored ? '🏀' : '🧱';
+          state.players = [`@${process.env.PLAYER} (${badge})`, ...state.players.filter(p => !p.startsWith(`@${process.env.PLAYER} `))].slice(0, 5);
+
+          const glove = {
+            left:   '     🧤                        ',
+            center: '                🧤             ',
+            right:  '                           🧤  '
+          }[block];
+
+          const ball = {
+            left:   '     🏀                        ',
+            center: '                🏀             ',
+            right:  '                           🏀  '
+          }[shot];
+
+          const repo = process.env.REPO;
+          const board = `<!-- GAME_STATE:${JSON.stringify(state)} -->
+          <!-- GAME_START -->
+          <div align="center">
+
+          \`\`\`text
+                    ╔═════════════════════════════════════╗
+                    ║      LEFT      CENTER      RIGHT    ║
+                    ║     [ 🥅 ]     [ 🥅 ]     [ 🥅 ]    ║
+                    ║  ${glove}   ║
+                    ║                                     ║
+                    ║  ${ball}   ║
+                    ╚═════════════════════════════════════╝
+             📊 Shots: ${state.shots}   |   ✅ Made: ${state.made}   |   🔥 Streak: ${state.streak}
+             📣 ${state.last}
+          \`\`\`
+
+          [![Shoot Left](https://img.shields.io/badge/🏀_Shoot_Left-0ea5e9?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Aleft&body=Click+%22Create%22+to+shoot+LEFT+on+Shradha's+GitHub+court!)
+          [![Shoot Center](https://img.shields.io/badge/🏀_Shoot_Center-8b5cf6?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Acenter&body=Click+%22Create%22+to+shoot+CENTER+on+Shradha's+GitHub+court!)
+          [![Shoot Right](https://img.shields.io/badge/🏀_Shoot_Right-ff6b35?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Aright&body=Click+%22Create%22+to+shoot+RIGHT+on+Shradha's+GitHub+court!)
+
+          **🏆 Recent Shooters:** ${state.players.join(' • ')}
+
+          </div>
+          <!-- GAME_END -->`.replace(/^          /gm, '');
+
+          readme = readme.replace(/<!-- GAME_STATE:.*?-->[\s\S]*?<!-- GAME_END -->/, board);
+          fs.writeFileSync('README.md', readme);
+
+          (async () => {
+            const headers = {
+              Authorization: `Bearer ${process.env.GITHUB_TOKEN}`,
+              'Content-Type': 'application/json',
+              'User-Agent': 'basketball-readme-game'
+            };
+            await fetch(`https://api.github.com/repos/${repo}/issues/${process.env.ISSUE_NUMBER}/comments`, {
+              method: 'POST',
+              headers,
+              body: JSON.stringify({ body: `${scored ? '🏀 **SWISH!!**' : '🧤 **BLOCKED!**'}\n\n${state.last}\n\nRefresh Shradha's profile to see the updated court!` })
+            });
+            await fetch(`https://api.github.com/repos/${repo}/issues/${process.env.ISSUE_NUMBER}`, {
+              method: 'PATCH',
+              headers,
+              body: JSON.stringify({ state: 'closed' })
+            });
+          })();
+          EOF
+
+      - name: Commit Updated Scoreboard
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "🏀 Update README Basketball Scoreboard"
+          git push
