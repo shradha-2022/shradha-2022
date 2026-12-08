@@ -1,71 +1,125 @@
-<div id="top" align="center">
+<div align="center">
 
-<!-- Hero Wave Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ffff,50:8b5cf6,100:ff6b35&height=220&section=header&text=Shradha%20Guttedar&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Systems%20Software%20Developer%20%E2%80%A2%20Cloud%20%26%20DevOps%20%E2%80%A2%20AI%20Researcher&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="Shradha Guttedar Banner" />
-
-<!-- Animated Typing Tagline -->
-<a href="https://shradhaportfoliosite.netlify.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&pause=1100&color=00FFFF&center=true&vCenter=true&width=720&lines=Interactive+3D+WebGL+%26+Three.js+Developer+Portfolio;Core+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+AWS+%E2%80%A2+Terraform+%E2%80%A2+Kubernetes;RASICO%3A+78.8%25+AWS+Cost+Cut+%40+95%25+Accuracy+(ICIR+2026);Open+to+Software%2C+Cloud+%26+AI+Engineering+Roles" alt="Typing Subtitle" />
-</a>
+<!-- Your LinkedIn Banner -->
+<img src="./banner.png" width="100%" alt="Shradha Guttedar — Java | Spring Boot | React | AWS | Docker" />
 
 <br/><br/>
 
-<!-- Primary Action Badges -->
-[![🚀 Live Site](https://img.shields.io/badge/🚀_Live_Portfolio-shradhaportfoliosite.netlify.app-00ffff?style=for-the-badge&logo=netlify&logoColor=07080f)](https://shradhaportfoliosite.netlify.app/)
-[![💼 LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shradha-guttedar-42a619226)
-[![📧 Hire Me](https://img.shields.io/badge/Hire_Me-shradhacg%40gmail.com-ff6b35?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shradhacg@gmail.com)
-[![License: MIT](https://img.shields.io/badge/License-MIT-10b981?style=for-the-badge)](LICENSE)
+<!-- Your Profile Avatar + Animated Typing Greeting -->
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://shradhaportfoliosite.netlify.app/">
+        <img src="./avatar.png" width="135" alt="Shradha Guttedar" />
+      </a>
+    </td>
+    <td>
+      <h3>👋 Hi, I'm Shradha Guttedar!</h3>
+      <a href="https://shradhaportfoliosite.netlify.app/">
+        <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&pause=1000&color=38BDF8&vCenter=true&width=520&lines=Systems+Software+Developer+%E2%80%A2+Cloud+%26+AI;78.8%25+AWS+Cost+Cut+via+RASICO+(ICIR+2026);Core+Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Terraform+%E2%80%A2+CKA;Play+My+Interactive+Basketball+Portfolio!+%F0%9F%8F%80" alt="Typing SVG" />
+      </a>
+      <p>
+        Systems-focused Software Developer &amp; MTech CSE Researcher building resilient Java backends, automated CI/CD pipelines, and applied AI systems.
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
-<!-- Quick Navigation Menu (awesome-readme pattern) -->
-[✨ Overview](#-overview) •
-[🚀 Featured Projects](#-featured-projects) •
-[🏗️ Architecture & File Map](#️-architecture--file-map) •
-[🔬 Research & Certs](#-research--certifications) •
-[⚡ Quick Start](#-quick-start) •
-[🗺️ Roadmap](#️-roadmap)
+<!-- Visitor Counter + Quick Links -->
+<img src="https://komarev.com/ghpvc/?username=shradha-2022&label=PROFILE+VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
+<a href="https://shradhaportfoliosite.netlify.app/"><img src="https://img.shields.io/badge/🏀_Play_My_Portfolio-Live_Site-ff6b35?style=for-the-badge" alt="Live Portfolio" /></a>
+<a href="https://www.linkedin.com/in/shradha-guttedar-42a619226"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:shradhacg@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-shradhacg%40gmail.com-10b981?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
 ---
 
-## ✨ Overview
+## 🏀 Play My Interactive Basketball Portfolio!
 
-Most developer portfolios are static pages. This project pairs a **3D WebGL-animated frontend (Three.js)** with a **systems-engineering showcase** built to let recruiters, founders, and engineers inspect my work in seconds.
+> Why read a static resume when you can **play** one? Guide my animated character through **7 interactive levels**, earn **XP & 6 unlockable badges**, and sink hoops in the **Slingshot Basketball Shoot-Out Mini-Game**!
 
-### 💡 Why I Built It
-* **First Impression in 3 Seconds:** Opens into a smooth, interactive 3D particle & geometric crystal scene with glassmorphic UI.
-* **Zero Bloat, Fast Load:** Built with clean **HTML5, CSS3, Vanilla JS & Three.js** — no heavy bundle overhead.
-* **Built for Both Exploration & Speed:** Interactive sections + an instant **⚡ Fast View** mode so busy hiring managers can scan projects, metrics, and resume links effortlessly.
+<div align="center">
 
-> 💡 *Pro Tip: Record a 5-second screen capture of your live site using [ScreenToGif](https://www.screentogif.com/) or [ezgif](https://ezgif.com/), save it as `assets/demo.gif`, and uncomment the preview line below for an instant visual demo!*
-<!-- <p align="center"><img src="assets/demo.gif" width="85%" alt="3D Portfolio Demo" /></p> -->
+| 🎮 Feature | 🚀 Action |
+| :--- | :--- |
+| **🏀 Basketball Shoot-Out Mini-Game + 7 Levels** | [**▶ Play Live Portfolio**](https://shradhaportfoliosite.netlify.app/) |
+| **⚡ One-Click Fast View** *(Recruiter Mode)* | [**📄 Skim Everything Instantly**](https://shradhaportfoliosite.netlify.app/) |
+| **💻 Portfolio Source Code** | [**🔗 View Repository**](https://github.com/shradha-2022/Shradha-s_portfolio) |
+
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Flagship Projects & Research
 
-| Project | Summary & Engineering Highlights | Core Stack | Impact / Link |
+| Project | Highlights | Tech Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **☁️ RASICO** | Risk-aware AWS EC2 Spot Instance recommendation engine using **XGBoost + SHAP** and **SimPy** discrete-event simulation, provisioned via **Terraform IaC**, containerized with **Docker**, and monitored via **CloudWatch + SNS**. | `Python`, `XGBoost`, `SHAP`, `SimPy`, `Terraform`, `Docker`, `AWS` | **78.8% cost reduction** · **95% accuracy** · **ICIR 2026** |
-| **📄 PaperPilot** | *(Add your 1-line summary from your PaperPilot repo here)* | *(Add tech stack)* | 🔗 [View Repo](https://github.com/shradha-2022) |
-| **🛡️ DDoS Attack Detection** | Real-time ML intrusion detection system classifying malicious network traffic with automated alerting. | `Python`, `ML`, `Streamlit`, `Security` | [🚀 Live Demo](https://ddos-attack-detectionwsn.streamlit.app/) |
-| **🎭 Deepfake Detection** | Transfer-learning CNN pipeline for image & video authenticity verification on Linux. | `Python`, `CNN`, `Deep Learning`, `Linux` | [💻 GitHub](https://github.com/shradha-2022/deepfake_detection) |
-| **📚 Library Management** | Full-stack REST APIs for book issuance, returns, RBAC, and Linux deployment with automated testing. | `Core Java`, `Spring Boot`, `MySQL`, `Linux` | [💻 GitHub](https://github.com/shradha-2022/LibraryManagementSystem) |
-| **🏫 Online School MS** | Role-Based Access Control (RBAC) platform for secure academic records & attendance workflows. | `Java`, `Spring MVC`, `MySQL`, `JS` | [💻 GitHub](https://github.com/shradha-2022/MyOnlineSchoolManagementSystem) |
-
-<p align="right"><a href="#top">⬆️ Back to top</a></p>
+| **☁️ RASICO** | Risk-aware AWS EC2 Spot Instance selector (**78.8% cost reduction**, **95% risk accuracy** · Published at **ICIR 2026**) | `XGBoost`, `SHAP`, `SimPy`, `Terraform`, `Docker`, `AWS` | [Repos](https://github.com/shradha-2022?tab=repositories) |
+| **📄 PaperPilot** | *(Add your 1-line summary of PaperPilot here)* | *(Add stack)* | [Repos](https://github.com/shradha-2022?tab=repositories) |
+| **🛡️ DDoS Attack Detection** | Real-time ML malicious traffic classifier & automated alerting | `Python`, `ML`, `Streamlit` | [Live Demo](https://ddos-attack-detectionwsn.streamlit.app/) |
+| **🎭 Deepfake Detection** | Transfer-learning CNN for image & video authenticity verification | `Python`, `CNN`, `Linux` | [GitHub](https://github.com/shradha-2022/deepfake_detection) |
+| **📚 Library Management System** | Full-stack REST APIs, RBAC & Linux deployment | `Core Java`, `Spring Boot`, `MySQL` | [GitHub](https://github.com/shradha-2022/LibraryManagementSystem) |
+| **🏫 Online School MS** | Role-Based Access Control (RBAC) academic platform | `Java`, `Spring MVC`, `MySQL` | [GitHub](https://github.com/shradha-2022/MyOnlineSchoolManagementSystem) |
 
 ---
 
-## 🏗️ Architecture & File Map
+## 🔬 Publications & Certifications
 
-```mermaid
-flowchart LR
-    A[🌐 index.html] --> B[🧊 Three.js 3D WebGL Scene]
-    A --> C[🎨 styles.css Glassmorphism & Themes]
-    A --> D[⚙️ script.js State & Transitions]
-    B --> E[✨ Interactive 3D Starfield + Morphing Core]
-    D --> F[🔍 Project & Skill Inspectors]
-    D --> G[⚡ Fast View / Recruiter Mode]
+* 📄 **ICIR 2026:** *Risk-Aware AWS EC2 Spot Instance Selection & Cost Optimization (RASICO)*
+* 📄 **IJSREM (NCFT'25):** *Decision Based Precision Farming using WSN* — [`DOI: 10.55041/IJSREM.NCFT067`](https://doi.org/10.55041/IJSREM.NCFT067)
+* 📄 **ICAIDFM 2026 (Accepted):** *Explainable Multimodal AI for Dietary Nutrient Estimation (DietAI++)*
+* 📄 **Co-authored:** *Email Automation & Alert System (EAAS)* — OAuth 2.0, Gmail API, Llama-3 & Twilio
+* 🏆 **Certs:** `CKA (Kubernetes)` · `CompTIA Security+` · `AWS Solutions Architecture` · `Linux Foundation LFS101` · `Postman API Expert` · `NPTEL`
+
+---
+
+## 🛠️ Tech Arsenal
+
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes_CKA-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+</div>
+
+---
+
+## 📊 GitHub Stats & Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=shradha-2022&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub Trophies" />
+
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api?username=shradha-2022&show_icons=true&theme=tokyonight&hide_border=true&bg_color=07142b" height="175" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shradha-2022&layout=compact&theme=tokyonight&hide_border=true&bg_color=07142b" height="175" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=shradha-2022&theme=tokyonight&hide_border=true&background=07142b" alt="GitHub Streak" />
+
+</div>
+
+---
+
+## 💭 Dev Quote of the Visit
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:041838,50:0ea5e9,100:38bdf8&height=85&section=footer" width="100%" />
+</div>
