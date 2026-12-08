@@ -67,23 +67,23 @@ jobs:
           <!-- GAME_START -->
           <div align="center">
 
-          \`\`\`text
-                    ╔═════════════════════════════════════╗
-                    ║      LEFT      CENTER      RIGHT    ║
-                    ║     [ 🥅 ]     [ 🥅 ]     [ 🥅 ]    ║
-                    ║  ${glove}   ║
-                    ║                                     ║
-                    ║  ${ball}   ║
-                    ╚═════════════════════════════════════╝
-             📊 Shots: ${state.shots}   |   ✅ Made: ${state.made}   |   🔥 Streak: ${state.streak}
-             📣 ${state.last}
-          \`\`\`
+          <pre>
+          ╔═════════════════════════════════════╗
+          ║      LEFT      CENTER      RIGHT    ║
+          ║     [ 🥅 ]     [ 🥅 ]     [ 🥅 ]    ║
+          ║  ${glove}   ║
+          ║                                     ║
+          ║  ${ball}   ║
+          ╚═════════════════════════════════════╝
+          📊 Shots: ${state.shots}   |   ✅ Made: ${state.made}   |   🔥 Streak: ${state.streak}
+          📣 ${state.last}
+          </pre>
 
-          [![Shoot Left](https://img.shields.io/badge/🏀_Shoot_Left-0ea5e9?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Aleft&body=Click+%22Create%22+to+shoot+LEFT+on+Shradha's+GitHub+court!)
-          [![Shoot Center](https://img.shields.io/badge/🏀_Shoot_Center-8b5cf6?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Acenter&body=Click+%22Create%22+to+shoot+CENTER+on+Shradha's+GitHub+court!)
-          [![Shoot Right](https://img.shields.io/badge/🏀_Shoot_Right-ff6b35?style=for-the-badge)](https://github.com/${repo}/issues/new?title=shoot%3Aright&body=Click+%22Create%22+to+shoot+RIGHT+on+Shradha's+GitHub+court!)
+          <a href="https://github.com/${repo}/issues/new?title=shoot%3Aleft&body=Click+%22Create%22+to+shoot+LEFT+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Left-0ea5e9?style=for-the-badge" alt="Shoot Left" /></a>
+          <a href="https://github.com/${repo}/issues/new?title=shoot%3Acenter&body=Click+%22Create%22+to+shoot+CENTER+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Center-8b5cf6?style=for-the-badge" alt="Shoot Center" /></a>
+          <a href="https://github.com/${repo}/issues/new?title=shoot%3Aright&body=Click+%22Create%22+to+shoot+RIGHT+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Right-ff6b35?style=for-the-badge" alt="Shoot Right" /></a>
 
-          **🏆 Recent Shooters:** ${state.players.join(' • ')}
+          <p><strong>🏆 Recent Shooters:</strong> ${state.players.join(' • ')}</p>
 
           </div>
           <!-- GAME_END -->`.replace(/^          /gm, '');
