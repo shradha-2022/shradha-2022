@@ -34,7 +34,7 @@
 
 > Pick a lane to shoot past the defender! Click a button → hit **Create** on the pre-filled issue → refresh this page in ~15 seconds to see your shot &amp; name on the live scoreboard!
 
-<!-- GAME_STATE:{"shots":0,"made":0,"streak":0,"last":"Court is open — take the first shot!","players":[]} -->
+<!-- GAME_STATE:{"shots":1,"made":1,"streak":1,"last":"SWISH! @shradha-2022 scored CENTER (defender went RIGHT)!","players":["@shradha-2022 (🏀)"]} -->
 <!-- GAME_START -->
 <div align="center">
 
@@ -42,19 +42,19 @@
 ╔═════════════════════════════════════╗
 ║      LEFT      CENTER      RIGHT    ║
 ║     [ 🥅 ]     [ 🥅 ]     [ 🥅 ]    ║
-║                 🧤                  ║
+║                             🧤     ║
 ║                                     ║
-║                 🏀                  ║
+║                  🏀                ║
 ╚═════════════════════════════════════╝
-📊 Shots: 0   |   ✅ Made: 0   |   🔥 Streak: 0
-📣 Court is open — take the first shot!
+📊 Shots: 1   |   ✅ Made: 1   |   🔥 Streak: 1
+📣 SWISH! @shradha-2022 scored CENTER (defender went RIGHT)!
 </pre>
 
 <a href="https://github.com/shradha-2022/shradha-2022/issues/new?title=shoot%3Aleft&body=Click+%22Create%22+to+shoot+LEFT+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Left-0ea5e9?style=for-the-badge" alt="Shoot Left" /></a>
 <a href="https://github.com/shradha-2022/shradha-2022/issues/new?title=shoot%3Acenter&body=Click+%22Create%22+to+shoot+CENTER+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Center-8b5cf6?style=for-the-badge" alt="Shoot Center" /></a>
 <a href="https://github.com/shradha-2022/shradha-2022/issues/new?title=shoot%3Aright&body=Click+%22Create%22+to+shoot+RIGHT+on+Shradha's+GitHub+court!"><img src="https://img.shields.io/badge/🏀_Shoot_Right-ff6b35?style=for-the-badge" alt="Shoot Right" /></a>
 
-<p><strong>🏆 Recent Shooters:</strong> <em>Be the first to shoot!</em></p>
+<p><strong>🏆 Recent Shooters:</strong> @shradha-2022 (🏀)</p>
 
 </div>
 <!-- GAME_END -->
