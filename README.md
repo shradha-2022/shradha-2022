@@ -97,7 +97,7 @@ Jump to the [**Research Library**](#-level-6--research-library). Interests: **ex
 <table>
   <tr>
     <td align="center" width="170">
-      <img src="./avatar.png" width="140" alt="Shradha Guttedar" />
+      <img src="https://github.com/shradha-2022.png?size=280" width="140" alt="Shradha Guttedar" style="border-radius:50%" />
     </td>
     <td>
       <h3>👋 Hi, I'm Shradha Guttedar</h3>
